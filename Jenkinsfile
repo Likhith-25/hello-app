@@ -12,7 +12,7 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/yourusername/HelloWorld.git'
+                git 'https://github.com/Likhith-25/hello-app.git'
             }
         }
 
